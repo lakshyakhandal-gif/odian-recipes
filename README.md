@@ -10,3 +10,6 @@ SKILLS
 git and gitHub
 HTML
 
+copyright of images
+they are taken from google-chrome
+
